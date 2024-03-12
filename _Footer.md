@@ -1,2 +1,5 @@
 ![Liberapay giving](https://img.shields.io/liberapay/gives/ephaberg?style=social&logoColor=yellow)
 ![GitHub License](https://img.shields.io/github/license/Ephaberg/slowloris?style=social&logo=Legal%20Disclaimer&logoColor=yellow&labelColor=yellow&color=yellow)
+![Liberapay receiving](https://img.shields.io/liberapay/receives/ephaberg?style=social&logoColor=yellow)
+![GitHub Sponsors](https://img.shields.io/github/sponsors/Ephaberg?style=social)
+![GitHub repo size](https://img.shields.io/github/repo-size/Ephaberg/slowloris?style=social&logoColor=green&labelColor=green&color=green)
